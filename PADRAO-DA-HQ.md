@@ -93,3 +93,21 @@ A regra, na prática:
    quebrado. Lição sem imagem é um estado normal, não um defeito.
 3. O que já foi publicado no Instagram fica lá. Isto aqui é sobre o peso do
    app, não sobre apagar o que a turma já viu.
+
+## Ao gerar várias semanas de uma vez
+
+Aprendido gerando as semanas 8 a 13 de uma sentada:
+
+1. **Uma por vez, sempre.** Enquanto o Gemini está desenhando, o botão de
+   enviar vira botão de **parar**. Mandar o pedido seguinte cedo demais
+   cancela o anterior — foi assim que as semanas 9, 10 e 11 sumiram na
+   primeira rodada, sem aviso nenhum. Espere a imagem aparecer antes de
+   escrever a próxima.
+2. **O índice das imagens não é confiável.** A página descarrega as imagens
+   que saíram da tela, e a lista muda de ordem entre uma chamada e outra.
+   Antes de capturar, confira o **título da faixa de cima** de cada imagem;
+   não confie na posição.
+3. **Recusa genérica ("não posso te ajudar com isso")** costuma vir de uma
+   cena, não do tema. Na semana 9 foi "correntes se partindo, pessoas
+   oprimidas"; trocada por "um portão de ferro se abrindo e a luz da manhã
+   entrando", passou na hora. Suavize a cena e reenvie — não mude a lição.
