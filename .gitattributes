@@ -1,0 +1,6 @@
+# O index.html e um arquivo so, de 2 MB: se cada edicao trocar as quebras de
+# linha, todo commit vira um diff de 12 mil linhas e some com o historico util.
+*.html text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
